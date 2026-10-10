@@ -18,6 +18,23 @@ ref = comma;
 }
 );
 width = 177;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (89,560);
+}
+);
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+angle = 180;
+pos = (177,624);
+ref = comma;
+}
+);
+width = 177;
 }
 );
 metricLeft = "=50";

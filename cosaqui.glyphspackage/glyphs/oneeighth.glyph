@@ -15,6 +15,21 @@ ref = fraction;
 }
 );
 width = 600;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+alignment = -1;
+pos = (20,0);
+ref = one.numr;
+},
+{
+alignment = -1;
+ref = fraction;
+}
+);
+width = 600;
 }
 );
 metricLeft = fraction;

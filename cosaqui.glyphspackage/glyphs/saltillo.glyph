@@ -16,6 +16,21 @@ nodes = (
 }
 );
 width = 264;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(164,384,l),
+(164,672,l),
+(100,672,l),
+(100,384,l)
+);
+}
+);
+width = 264;
 }
 );
 metricLeft = h;

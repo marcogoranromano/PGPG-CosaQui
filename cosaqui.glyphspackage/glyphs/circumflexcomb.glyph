@@ -24,6 +24,29 @@ nodes = (
 }
 );
 width = 366;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (183,480);
+}
+);
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(183,632,l),
+(276,552,l),
+(316,601,l),
+(183,712,l),
+(50,601,l),
+(90,552,l)
+);
+}
+);
+width = 366;
 }
 );
 metricLeft = "=50";

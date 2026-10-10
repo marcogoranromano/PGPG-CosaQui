@@ -10,6 +10,15 @@ ref = dotaccentcomb;
 }
 );
 width = 164;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = dotaccentcomb;
+}
+);
+width = 164;
 }
 );
 unicode = 729;

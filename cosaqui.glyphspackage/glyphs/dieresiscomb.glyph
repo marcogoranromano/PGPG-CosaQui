@@ -43,6 +43,48 @@ ref = period;
 }
 );
 width = 302;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (151,480);
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(231,560,l),
+(231,624,l),
+(167,624,l),
+(167,560,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(135,560,l),
+(135,624,l),
+(71,624,l),
+(71,560,l)
+);
+}
+);
+};
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+pos = (13,560);
+ref = period;
+},
+{
+pos = (125,560);
+ref = period;
+}
+);
+width = 302;
 }
 );
 metricLeft = "=50";

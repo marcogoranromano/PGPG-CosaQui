@@ -12,6 +12,18 @@ ref = tildecomb;
 }
 );
 width = 356;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = brevecomb;
+},
+{
+ref = tildecomb;
+}
+);
+width = 356;
 }
 );
 metricLeft = "=50";

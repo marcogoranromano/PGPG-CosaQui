@@ -16,6 +16,21 @@ nodes = (
 }
 );
 width = 164;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(114,-256,l),
+(114,672,l),
+(50,672,l),
+(50,-256,l)
+);
+}
+);
+width = 164;
 }
 );
 unicode = 124;
