@@ -30,6 +30,35 @@ nodes = (
 }
 );
 width = 264;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (132,0);
+},
+{
+name = side;
+pos = (164,672);
+},
+{
+name = top;
+pos = (132,672);
+}
+);
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(164,0,l),
+(164,672,l),
+(100,672,l),
+(100,0,l)
+);
+}
+);
+width = 264;
 }
 );
 metricLeft = n;

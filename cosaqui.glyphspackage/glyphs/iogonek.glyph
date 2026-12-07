@@ -18,6 +18,23 @@ ref = ogonekcomb;
 }
 );
 width = 264;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = idotless;
+},
+{
+pos = (37,0);
+ref = dotaccentcomb;
+},
+{
+pos = (-1,0);
+ref = ogonekcomb;
+}
+);
+width = 264;
 }
 );
 unicode = 303;

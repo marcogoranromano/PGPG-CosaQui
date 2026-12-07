@@ -14,6 +14,19 @@ ref = gravecomb;
 }
 );
 width = 522;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = a;
+},
+{
+pos = (109,0);
+ref = gravecomb;
+}
+);
+width = 522;
 }
 );
 unicode = 224;

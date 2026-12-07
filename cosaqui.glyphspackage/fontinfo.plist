@@ -1,5 +1,5 @@
 {
-.appVersion = "4107";
+.appVersion = "4108";
 .formatVersion = 3;
 axes = (
 {
@@ -146,6 +146,69 @@ GSOffsetHorizontal = 8;
 GSOffsetKeepCompatible = 1;
 GSOffsetVertical = 8;
 };
+},
+{
+axesValues = (
+100
+);
+customParameters = (
+{
+name = "Master Icon Glyph Name";
+value = A;
+}
+);
+guides = (
+{
+angle = 180;
+lockAngle = 1;
+name = Diacritici;
+pos = (0,560);
+},
+{
+angle = 180;
+lockAngle = 1;
+name = Diacritici;
+pos = (0,704);
+},
+{
+name = Parentesi;
+pos = (0,-64);
+},
+{
+angle = 180;
+lockAngle = 1;
+name = "BL numr";
+pos = (0,348);
+}
+);
+id = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+metricValues = (
+{
+over = 16;
+pos = 672;
+},
+{
+over = 16;
+pos = 640;
+},
+{
+over = 16;
+pos = 480;
+},
+{
+over = -16;
+},
+{
+over = -16;
+pos = -256;
+}
+);
+name = Bold;
+userData = {
+GSCornerRadius = 15;
+GSOffsetHorizontal = -54;
+GSOffsetVertical = -54;
+};
 }
 );
 instances = (
@@ -196,6 +259,9 @@ gridLength = 32;
 gridSubDivision = 32;
 };
 unitsPerEm = 1000;
+userData = {
+GSDontShowVersionAlert = 1;
+};
 versionMajor = 1;
 versionMinor = 0;
 }

@@ -10,6 +10,15 @@ ref = caroncomb;
 }
 );
 width = 366;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = caroncomb;
+}
+);
+width = 366;
 }
 );
 unicode = 711;

@@ -28,6 +28,34 @@ ref = four.dnom;
 }
 );
 width = 600;
+},
+{
+background = {
+shapes = (
+{
+alignment = -1;
+pos = (338,0);
+ref = two.dnom;
+}
+);
+};
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+alignment = -1;
+pos = (20,0);
+ref = one.numr;
+},
+{
+alignment = -1;
+ref = fraction;
+},
+{
+pos = (338,0);
+ref = four.dnom;
+}
+);
+width = 600;
 }
 );
 metricLeft = fraction;

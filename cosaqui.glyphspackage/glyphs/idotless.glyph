@@ -30,6 +30,35 @@ nodes = (
 }
 );
 width = 264;
+},
+{
+anchors = (
+{
+name = bottom;
+pos = (131,0);
+},
+{
+name = ogonek;
+pos = (130,0);
+},
+{
+name = top;
+pos = (132,480);
+}
+);
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(164,0,l),
+(164,480,l),
+(100,480,l),
+(100,0,l)
+);
+}
+);
+width = 264;
 }
 );
 unicode = 305;

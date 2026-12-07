@@ -12,6 +12,17 @@ scale = (-1,1);
 }
 );
 width = 331;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+pos = (331,0);
+ref = guilsinglright;
+scale = (-1,1);
+}
+);
+width = 331;
 }
 );
 unicode = 8249;

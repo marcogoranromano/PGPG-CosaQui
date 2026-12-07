@@ -14,6 +14,19 @@ ref = cedillacomb;
 }
 );
 width = 512;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+ref = s;
+},
+{
+pos = (110,-16);
+ref = cedillacomb;
+}
+);
+width = 512;
 }
 );
 unicode = 351;

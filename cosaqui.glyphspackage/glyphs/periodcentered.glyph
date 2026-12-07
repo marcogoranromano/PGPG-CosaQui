@@ -11,6 +11,16 @@ ref = period;
 }
 );
 width = 190;
+},
+{
+layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
+shapes = (
+{
+pos = (0,288);
+ref = period;
+}
+);
+width = 190;
 }
 );
 metricLeft = period;
