@@ -1,13 +1,21 @@
 {
 displayStrings = (
-"info@typophrenic.com
+"0123456789
+/zero.dnom/one.dnom/two.dnom/three.dnom/four.dnom/five.dnom/six.dnom/seven.dnom/eight.dnom/nine.dnom 
+/zero.numr/one.numr/two.numr/three.numr/four.numr/five.numr/six.numr/seven.numr/eight.numr/nine.numr 
+⁄ ½ ¼ ¾ ⅛ ⅜ ⅝ ⅞",
+"ẞ ß ʒ ǯ wøð ǥ Ʒ Ǯ B €35 
 
-Bianca&Bernie H&M H&H O&O
+NUOVI SIMBOLI:
+$£¥₿¢¤®¶†‡◌
++−×÷=≠±¬%‰
+§◊∞><±≥≤
 
-© 2026 — Marco Goran Romano
+NUOVA PUNTEGGIATURA:
+*
 
-Font™ FONT™
-°|¦¶§®†‡₿¢¤$€£¥+−×÷=≠><≥≤±¬∞%‰",
-A
+£28 $42 50¢ AL 100%
+Marchio®
+"
 );
 }

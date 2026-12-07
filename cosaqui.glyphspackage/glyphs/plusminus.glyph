@@ -3,11 +3,45 @@ glyphname = plusminus;
 layers = (
 {
 layerId = m01;
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(518,384,l),
+(358,384,l),
+(358,320,l),
+(518,320,l)
+);
 },
 {
-layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
-width = 600;
+closed = 1;
+nodes = (
+(70,320,l),
+(230,320,l),
+(230,384,l),
+(70,384,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(326,224,l),
+(326,480,l),
+(262,480,l),
+(262,224,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(70,127,l),
+(517,127,l),
+(517,191,l),
+(70,191,l)
+);
+}
+);
+width = 588;
 }
 );
 unicode = 177;

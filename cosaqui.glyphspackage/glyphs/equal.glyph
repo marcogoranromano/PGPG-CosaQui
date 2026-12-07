@@ -3,11 +3,27 @@ glyphname = equal;
 layers = (
 {
 layerId = m01;
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(70,320,l),
+(485,320,l),
+(485,384,l),
+(70,384,l)
+);
 },
 {
-layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
-width = 600;
+closed = 1;
+nodes = (
+(70,127,l),
+(485,127,l),
+(485,191,l),
+(70,191,l)
+);
+}
+);
+width = 555;
 }
 );
 unicode = 61;

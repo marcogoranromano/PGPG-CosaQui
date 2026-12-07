@@ -3,11 +3,16 @@ glyphname = Ezhcaron;
 layers = (
 {
 layerId = m01;
-width = 600;
+shapes = (
+{
+ref = Ezh;
 },
 {
-layerId = "F108FCDC-B5A5-419B-B6B1-3443963BD00A";
-width = 600;
+pos = (95,160);
+ref = caroncomb;
+}
+);
+width = 556;
 }
 );
 unicode = 494;
